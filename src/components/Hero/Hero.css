@@ -1,0 +1,109 @@
+.hero {
+  padding: 72px 60px 60px;
+  text-align: center;
+  animation: fadeUp 0.7s ease both;
+}
+
+.hero__title {
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 800;
+  line-height: 1.15;
+  max-width: 520px;
+  margin: 0 auto 16px;
+  color: #fff;
+}
+
+.hero__subtitle {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.45);
+  max-width: 340px;
+  margin: 0 auto 28px;
+  line-height: 1.6;
+}
+
+.hero__buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+
+.hero__nfts {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.hero__nft-card {
+  flex: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  aspect-ratio: 1 / 1.05;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  animation: fadeUp 0.6s ease both;
+  transition: transform 0.3s;
+}
+
+.hero__nft-card:hover {
+  transform: scale(1.03);
+}
+
+.hero__nft-emoji {
+  font-size: 80px;
+}
+
+.hero__nft-hat {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 22px;
+}
+
+/* Shared button styles */
+.btn {
+  padding: 10px 22px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s, border-color 0.2s;
+  font-family: inherit;
+}
+
+.btn--primary {
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+}
+
+.btn--primary:hover {
+  background: #6d28d9;
+  transform: translateY(-1px);
+}
+
+.btn--outline {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn--outline:hover {
+  border-color: rgba(255, 255, 255, 0.7);
+  transform: translateY(-1px);
+}
+
+@media(max-width:767px){
+  .hero__nft-emoji{
+    font-size: 10vw;
+  }
+  .hero__nft-hat{
+    font-size: 2vw;
+  }
+}

@@ -1,0 +1,105 @@
+.cta {
+  margin: 0 60px 80px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #c026d3 0%, #7c3aed 50%, #e11d48 100%);
+  padding: 56px 48px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta__glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 50%, rgba(255, 255, 255, 0.08), transparent 60%);
+  pointer-events: none;
+}
+
+.cta__title {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 700;
+  margin-bottom: 12px;
+  position: relative;
+  color: #fff;
+}
+
+.cta__subtitle {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 32px;
+  position: relative;
+}
+
+.cta__form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  max-width: 480px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.cta__input {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  padding: 12px 18px;
+  color: #fff;
+  font-size: 13px;
+  font-family: inherit;
+  backdrop-filter: blur(10px);
+  outline: none;
+}
+
+.cta__input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.cta__button {
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.cta__button:hover {
+  background: #6d28d9;
+}
+
+.cta__contact {
+  display: inline-block;
+  margin-top: 16px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: underline;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.2s;
+}
+
+.cta__contact:hover {
+  color: #fff;
+}
+
+@media(max-width:767px){
+
+  .cta {
+    margin: 20px;
+  }
+
+  .cta__form{
+    display: flex;
+    flex-direction: column;
+    max-width: 180px;
+  }
+
+
+}
